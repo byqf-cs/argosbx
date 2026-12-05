@@ -1,5 +1,5 @@
 
-##作者：https://github.com/yonggekkk/argosbx
+##作者： https://github.com/yonggekkk/argosbx
 ## Argosbx一键无交互小钢炮脚本💣：极简 + 轻量 + 快速
 
 ---------------------------------------
